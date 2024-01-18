@@ -17,7 +17,7 @@ The script tries to [format](https://github.com/frownbreaker/Disk-Defibrillator/
 I was having a clear-out and found many old disks from the 80s and 90s. These disks were from home and work from PC, Mac and Amiga.
 I had trouble reading some disks and wanted to see if any were recoverable. Read this section on [why floppy disks fail](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Why-Floppy-Disks-Fail)
 
-At this point, I should point out that I'm a programmer and also have hardware-level knowledge of the MFM recording used on these disks from manufacture, and drive hardware down to the controller chips and the software in various operating systems.
+At this point, I should point out that I'm a programmer and also have hardware-level knowledge of the MFM recording used on these disks from manufacture, and drive hardware down to the controller chips and the software in various operating systems. If you are new to disk drives this very high-level explanation of [disk drive operations](mm) may be useful.
 
 Wanted to use my main desktop PC running Windows 11 so I had a few options
 
@@ -52,10 +52,5 @@ These last 2 were hardware-related. The first was noise from the mechanics of th
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/56c24a98-7088-4d80-b026-bd914d716d88)
 
-# How a Disk Drive Works
-A disk drive is a device that stores data on one or more rotating disks, called platters on hard disks. In contrast with floppy disks which are soft flexible mylar, hard disks are typically glass, rigid not able to take knocks when in operation, and both have a magnetic coating. Floppy disks are more mobile (smaller grams Vs hundreds of grams, light plastic Vs metal). The data is stored in the form of tiny magnetised regions, called bits, that can have two possible states: 0 or 1. The disk drive has a moving arm, called the actuator, that has one or more read/write heads attached to it. The read/write heads can read or write data to the disk by changing or sensing the magnetic orientation of the bits.
 
-Formatting is the process of preparing a disk for use by an operating system and its applications. Formatting involves creating a file system on the disk, which is a way of organising and managing the data. Formatting also involves writing some information to the disk, such as a boot sector, a partition table, and a directory structure. Formatting does not erase all the data on the disk, but it makes it inaccessible to the operating system. The data can still be recovered with special tools unless it is overwritten by new data.
-
-Writing data on a disk is the process of storing information on the disk by changing the magnetic orientation of the bits. Writing data to a disk can overwrite the existing data on the disk, making it unrecoverable. Writing data to a disk does not change the file system or the structure of the disk, unless the data is written to a special area, such as the boot sector, FAT or the partition table.
 
