@@ -12,5 +12,7 @@ If it's important contract a professional data recovery team. Remember many soft
 # How it Works
 This script [started life](https://github.com/frownbreaker/Disk-Defibrillator/wiki/My-Journey-Begins) as a simple loop of format commands and I soon realised a simple script could automate much of the work:  The script tries to [format](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Format-Explained) the disk in drive A: The format is repeated until at least 2 formats are complete with no bad sectors. If bad sectors are found during the format process, the format continues until we see the number of bad sectors start to stabilise or increase slightly. Typically each successive format should see the # bad sectors fall. This will happen until the bad sector hits zero or the only errors left are hard (unrecoverable) at this point the bad sector count should level off to a contestant value or rise slightly.
 
+1. Sunny Day Run on a Disk with no errors or a few soft errors that can be corrected: [sunny day](mm)
+
 
 
