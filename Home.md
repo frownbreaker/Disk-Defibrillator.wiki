@@ -17,7 +17,7 @@ The script tries to [format](https://github.com/frownbreaker/Disk-Defibrillator/
 I was having a clear-out and found many old disks from the 80s and 90s. These disks were from home and work from PC, Mac and Amiga.
 I had trouble reading some disks and wanted to see if any were recoverable. Read this section on [why floppy disks fail](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Why-Floppy-Disks-Fail)
 
-At this point, I should point out that I'm a programmer and also have hardware-level knowledge of the MFM recording used on these disks from manufacture, and drive hardware down to the controller chips and the software in various operating systems. If you are new to disk drives this very high-level explanation of [disk drive operations](mm) may be useful.
+At this point, I should point out that I'm a programmer and also have hardware-level knowledge of the MFM recording used on these disks from manufacture, and drive hardware down to the controller chips and the software in various operating systems. If you are new to disk drives this very high-level explanation of [disk drive operations](https://github.com/frownbreaker/Disk-Defibrillator/wiki/How-a-Disk-Drive-Works) may be useful.
 
 Wanted to use my main desktop PC running Windows 11 so I had a few options
 
