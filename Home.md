@@ -1,4 +1,12 @@
-# Disk-Defibrillator#
+# Disk-Defibrillator
+
+This is a batch file for Windows 11. I've developed it using a USB Floppy drive. The drive is associated with A:
+
+# How it Works
+The script tries to format the disk in drive A: The format is repeated until at least 2 formats are complete with no bad sectors. If bad sectors are found during the format process, the format continues until the format finds _**more **_bad sectors than the previous format.
+
+
+# History
 
 I was having a clear-out and found many old disks from the 80s and 90s. These disks were from home and work from PC, Mac and Amiga.
 I had trouble reading some disks and wanted to see if any were recoverable.
