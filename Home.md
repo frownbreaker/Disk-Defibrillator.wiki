@@ -1,6 +1,13 @@
 # Disk-Defibrillator
 
 This is a batch file for Windows 11. I've developed it using a USB Floppy drive. The drive is associated with A:
+If you have valuable data please copy as much of the data as you can onto more modern media. In 2024 Floppy disk media is seen as unreliable compared to modern storage technologies.
+
+This script is NOT for removing data. It DESTROYS data its role is to bring media back into service and validate new media. Only use software on disks that have no data. If you have data that is important ensure you have >3 copies in >2 sites across multiple media formats (Hard Disk, Could, SSD). 
+
+Remember when you have ONLY ONE BACKUP it's not a backup it's an accident waiting to happen. Copy data to hard drives / SSDs.
+
+If it's important contract a professional data recovery team. Remember many software packages for old IBM, Amiga, and Mac can be downloaded from retro sites.
 
 # How it Works
 The script tries to format the disk in drive A: The format is repeated until at least 2 formats are complete with no bad sectors. If bad sectors are found during the format process, the format continues until we see the number of bad sectors start to stabilise or increase slightly. Typically each successive format should see the # bad sectors fall. This will happen until the bad sector hits zero or the only errors left are hard (unrecoverable) at this point the bad sector count should level off to a contestant value or rise slightly.
