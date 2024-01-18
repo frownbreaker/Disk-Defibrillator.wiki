@@ -14,12 +14,13 @@ The script repeated the format and saw errors creep back, so it continued to ref
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/07ce7dea-6de5-45aa-9fa6-b23c2f3f4ae6)
 
-As formatting is repeated the script looks to see if we can 2 formats completed without errors. It's looking for an indication that the disk is in a stable state. Either formatting with no errors at least twice consecutively or twice with errors where the # bad sectors is the same or increases.
+As formatting is repeated the script looks to see if we can 2 formats completed without errors. It's looking for an indication that the disk is in a stable state. Either formatting with no errors at least twice consecutively or twice with errors where the # bad sectors are the same or increase.
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/b40510a9-81ff-478e-9255-6bd43f365e0c)
 
+In this case all errors were recovered and the whole disk formatted with no errors twice. This consistent performance was what the script was looking for so it stops formatting,
 
-![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/0d40b8a0-fc19-4402-8bd8-b8d97b490e49)
+![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/cf7040eb-ad90-4f13-ba9e-3bf3daee325c)
 
 
 
