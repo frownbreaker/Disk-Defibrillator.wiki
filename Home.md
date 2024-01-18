@@ -58,10 +58,10 @@ These are more permanent errors, often caused by physical damage to the disk sur
 Bad sectors are areas on the disk where data cannot be reliably stored or retrieved. During formatting or disk initialization, the disk controller identifies and marks bad sectors. The operating system then avoids using these sectors for data storage.
 FAT Table and Track 0:
 
-##FAT, File Allocation Table (FAT)
+## FAT, File Allocation Table (FAT)
 The FAT is a crucial component of the disk's file system. It keeps track of the location of files on the disk.
 
-##Track 0
+## Track 0
 Track 0 is significant because it often contains essential system information and the master boot record (MBR). The MBR provides information about the disk's partition structure and how the operating system should interact with the disk.
 
 Understanding these concepts helps in managing and troubleshooting issues related to 3.5" floppy disks and their data storage.
