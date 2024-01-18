@@ -7,31 +7,10 @@ This script is NOT for removing data. It DESTROYS data its role is to bring medi
 
 Remember when you have ONLY ONE BACKUP it's not a backup it's an accident waiting to happen. Copy data to hard drives / SSDs.
 
-If it's important contract a professional data recovery team. Remember many software packages for old IBM, Amiga, and Mac can be downloaded from retro sites.
+If it's important contract a professional data recovery team. Remember many software packages for old IBM, Amiga, and Mac can be downloaded from retro sites. This is my [background ](https://github.com/frownbreaker/Disk-Defibrillator/wiki/History)to why I wrote the script.
 
 # How it Works
 The script tries to [format](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Format-Explained) the disk in drive A: The format is repeated until at least 2 formats are complete with no bad sectors. If bad sectors are found during the format process, the format continues until we see the number of bad sectors start to stabilise or increase slightly. Typically each successive format should see the # bad sectors fall. This will happen until the bad sector hits zero or the only errors left are hard (unrecoverable) at this point the bad sector count should level off to a contestant value or rise slightly.
-
-# History
-
-I was having a clear-out and found many old disks from the 80s and 90s. These disks were from home and work from PC, Mac and Amiga.
-I had trouble reading some disks and wanted to see if any were recoverable. Read this section on [why floppy disks fail](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Why-Floppy-Disks-Fail)
-
-At this point, I should point out that I'm a programmer and also have hardware-level knowledge of the MFM recording used on these disks from manufacture, and drive hardware down to the controller chips and the software in various operating systems. If you are new to disk drives this very high-level explanation of [disk drive operations](https://github.com/frownbreaker/Disk-Defibrillator/wiki/How-a-Disk-Drive-Works) may be useful.
-
-Wanted to use my main desktop PC running Windows 11 so I had a few options
-
-1. Run Spinrite / Norton Disk Doctor etc under emulation
-1. Build a PC to run DOS and use that to format disks
-1. Find some software to run on my Windows 11 PC
-
-Option 1. was slow very slow. I wanted something that would be fast enough that good disks would format and be checked in a few minutes, and recovery processing to take the least amount of time without sacrificing verification of the media.
-
-Option 2. Was too much effort. I had a USB drive connected and it worked flawlessly
-
-Option 3. I did find some software that did run but it was not clear what it was doing or why. Also, it was not open source so I could not change what it did to suit my needs.
-
-I wanted to work out what would work and the types of concerns I'd encounter on the media I had (a few hundred disks)
 
 # My Journey Begins
 
