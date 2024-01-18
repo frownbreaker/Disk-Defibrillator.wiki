@@ -24,8 +24,4 @@ In this case, all errors were recovered and the whole disk was formatted with no
 
 Finally, the script performed scanning of the disk surface to test for marginal errors. It did the first scan in 54 seconds which is normal for a disk with no errors (it shows no retry / reread events that slow the process) the script will keep testing for a surface of the disk until no bad sectors are reported on 2 successive scans or no sectors are detected as bad on 2 successive passes. The final report confirms the disk is in a good state with no bad sectors.
 
-![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/575c1003-0932-498e-8eb9-da63632b3bc9)
-
-
-
-
+![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/795915d4-ff92-40ad-8a3d-c5333dabf35d)
