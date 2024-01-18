@@ -23,6 +23,26 @@ I wanted to work out what would work and the types of concerns I'd encounter on 
 
 Initially, I just went with Format A: /F:720 etc and that was fine. Then I realised that the modern format program did not need to be told about track count so Format A: was fine! Some disks would read fine without formatting it was great to see files from the 80s! I could even copy data I wanted to keep to my PC. It was noticeable that some disks would provide a directory listing but some of the files were unreadable -  understandable after > 30 years. To be clear I had no data that I wanted on this disk and anything I found was just for reminiscing.
 
+What I noticed was the disks seemed to behave in one of a range of ways:
+
+1. Read and format with no errors / some errors
+1. Not be readable at all but would format with no errors / some errors
+1. Would not format reporting a BAD Track 0
+
+These were typical disk errors, but there were 2 new errors I'd not seen before:
+
+1. Would make an odd persistent sound that did not disappear after 3 or 4 seconds when inserted
+1. Would not insert properly or be hard to eject once inserted
+
+These last 2 were hardware-related. The first was noise from the mechanics of the disk becoming stiff and it was hard for the drive motor to rotate the disk. Many newer drives have current limiting circuits in place to prevent the motor from burning out. This is a combination of drive hardware but also the floppy disk controller chip. e.g. the 177 was an improved version of the earlier FD1771 chip, which used single-density FM encoding. The 1770 chip added support for double-density MFM encoding, which increased the storage capacity and compatibility of floppy disks. It also had an internal digital data separator and write precompensator, which reduced the need for external components and increased the reliability of the chip. The second was that the disk enclosure had become warped so the disk was no longer flat but warped. Putting the disks on a level surface and checking disks was a simple and fast way to find warped disks. These disks while not useable can be a good source of parts: Shutters, shutter springs, internal disks and hub etc.
+
+
+
+
+
+
+
+
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/56c24a98-7088-4d80-b026-bd914d716d88)
 
 
