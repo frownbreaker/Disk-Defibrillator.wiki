@@ -18,13 +18,13 @@ As formatting is repeated the script looks to see if we can 2 formats completed 
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/b40510a9-81ff-478e-9255-6bd43f365e0c)
 
-In this case all errors were recovered and the whole disk formatted with no errors twice. This consistent performance was what the script was looking for so it stops formatting,
+In this case, all errors were recovered and the whole disk was formatted with no errors twice: Format 17 and 18. This consistent performance was what the script was looking for so it stopped formatting,
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/cf7040eb-ad90-4f13-ba9e-3bf3daee325c)
 
+Finally, the script performed scanning of the disk surface to test for marginal errors. It did the first scan in 54 seconds which is normal for a disk with no errors (it shows no retry / reread events that slow the process) the script will keep testing for a surface of the disk until no bad sectors are reported on 2 successive scans or no sectors are detected as bad on 2 successive passes. The final report confirms the disk is in a good state with no bad sectors.
 
-
-
+![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/575c1003-0932-498e-8eb9-da63632b3bc9)
 
 
 
