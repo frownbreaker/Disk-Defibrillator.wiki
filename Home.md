@@ -112,13 +112,15 @@ These were typical disk errors, but there were 2 new errors I'd not seen before:
 
 These last 2 were hardware-related. The first was noise from the mechanics of the disk becoming stiff and it was hard for the drive motor to rotate the disk. Many newer drives have current limiting circuits in place to prevent the motor from burning out. This is a combination of drive hardware but also the floppy disk controller chip. e.g. the 177 was an improved version of the earlier FD1771 chip, which used single-density FM encoding. The 1770 chip added support for double-density MFM encoding, which increased the storage capacity and compatibility of floppy disks. It also had an internal digital data separator and write precompensator, which reduced the need for external components and increased the reliability of the chip. The second was that the disk enclosure had become warped so the disk was no longer flat but warped. Putting the disks on a level surface and checking disks was a simple and fast way to find warped disks. These disks while not useable can be a good source of parts: Shutters, shutter springs, internal disks and hub etc.
 
-
-
-
-
-
-
-
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/56c24a98-7088-4d80-b026-bd914d716d88)
+
+# How a Disk Drive Works
+A disk drive is a device that stores data on one or more rotating disks, called platters on hard disks. In contrast with floppy disks which are soft flexible mylar, hard disks are typically glass, rigid not able to take knocks when in operation, and both have a magnetic coating. Floppy disks are more mobile (smaller grams Vs hundreds of grams, light plastic Vs metal). The data is stored in the form of tiny magnetized regions, called bits, that can have two possible states: 0 or 1. The disk drive has a moving arm, called the actuator, that has one or more read/write heads attached to it. The read/write heads can read or write data to the disk by changing or sensing the magnetic orientation of the bits.
+
+Formatting is the process of preparing a disk for use by an operating system and its applications. Formatting involves creating a file system on the disk, which is a way of organising and managing the data. Formatting also involves writing some information to the disk, such as a boot sector, a partition table, and a directory structure. Formatting does not erase all the data on the disk, but it makes it inaccessible to the operating system. The data can still be recovered with special tools unless it is overwritten by new data.
+
+Writing data on a disk is the process of storing information on the disk by changing the magnetic orientation of the bits. Writing data to a disk can overwrite the existing data on the disk, making it unrecoverable. Writing data to a disk does not change the file system or the structure of the disk, unless the data is written to a special area, such as the boot sector, FAT or the partition table.
+
+[The following diagrams illustrate how a disk drive stores data on a disk, and how formatting and writing data to a disk are different](
 
 
