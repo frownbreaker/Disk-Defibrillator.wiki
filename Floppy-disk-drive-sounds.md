@@ -1,6 +1,6 @@
-# Floppy disk drive sounds
+# You can tell a lot from a floppy disk drive by listening carefully
 
-A **floppy disk drive** (**FDD**) is a type of disk storage device that uses a thin and flexible magnetic disk to store and retrieve data. Floppy disk drives produce various sounds when they operate, depending on the actions they perform and the conditions of the disks. Some of these sounds are normal and indicate the proper functioning of the drive, while others may indicate errors or problems with the disk or the drive.
+Floppy disk drives are mechanical storage devices and the sound of the mechanisms of the drive and the disk can be very useful. A **floppy disk drive** (**FDD**) is a type of disk storage device that uses a thin and flexible magnetic disk to store and retrieve data. Floppy disk drives produce various sounds when they operate, depending on the actions they perform and the conditions of the disks. Some of these sounds are normal and indicate the proper functioning of the drive, while others may indicate errors or problems with the disk or the drive.
 
 ## Normal sounds
 
