@@ -8,7 +8,7 @@ This script [started life](https://github.com/frownbreaker/Disk-Defibrillator/wi
 1. [Sunny day](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Sunny-Day-Senario) Run on a Disk with no errors or a few soft errors that can be corrected.
 1. [Raining Day](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Rainy-Day) Run on a disk with unrecoverable errors on track 0.
 1. [Rainy then Sunny day](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Rainy,-then-Sunny)
-1. [Data on Disk](dd)
+1. [Data on Disk](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Data-found-on-Disk)
 
 As you can see you will end up with 3 types of disk. 
 
