@@ -14,7 +14,7 @@ As you can see you will end up with 4 types of disk.
 
 1. Formatted with no errors - ideal for all uses
 1. Formatted with some errors but the errors are marked as bad on the disk so the operating system won't use them. Good for working program disks and working non-original data, where a loss would not pose a problem. Examples might be boot disks, program disks, or font disks. Note that some devices with disk drives (typewriters etc) use the disk and assume the whole disk is working without error. Most computers will tolerate disks with bad sectors marked as bad.
-1. Disks that will not format. Reviving End of Life Disks
+1. Disks that will not format. [Reviving End of Life Disks](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Reviving-End-of-Life-Disks)
 1. Disk with readable data
 
 
