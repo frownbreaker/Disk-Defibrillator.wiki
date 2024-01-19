@@ -12,6 +12,6 @@ The script continues to format the disk as the bad sector count reduces..
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/62df0ddc-59e7-4b33-81af-d23723116d7c)
 
-When the defect count stabilises or starts to increase we have hit the limit on soft errors. Any increase in bad sectors we see are marginal sectors failing. If you want to know more about the type of defects that can occur on floppy disks.
+When the defect count stabilises or starts to increase we have hit the limit on soft errors. Any increase in bad sectors we see are marginal sectors failing. If you want to know more about the type of defects that can occur on floppy disks. In the example below there were no marginal sectors we just hit the ceiling on soft errors leaving a constant body of hard errors. We know this as the error count was stable (the same) for successive formats. The script detected this and stopped formatting..
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/e53abc6d-2b07-4505-86a8-1158ac020497)
