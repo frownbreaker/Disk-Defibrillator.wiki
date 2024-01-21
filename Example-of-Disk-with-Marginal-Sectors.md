@@ -12,10 +12,13 @@ With later formats not making much of a dent in the bad sector count it looks li
 
 Finally, the format process started to correct marginal sectors on the disk. These hold data but not for long, so the format reports them as good and in the next format they fail. This is why **we saw the bad sector count increase**.
 
+At this point, the recovery script, sees the defect count rising and stops formatting. If we kept going it would just be the marginal sectors being marked as good only to fail minutes later a fix-and-break cycle that would just waste time. The disk surface scans find the marginal errors marking them as bad so the operating system will not use them.
+
+
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/20339898-6e7c-403a-aff7-22953f93e37c)
+
+The final scan reports no problems.
 
 ![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/1d4c2ffe-2322-4cb4-a374-6c8811222b4f)
 
-At this point, the recovery script stops formatting. If we kept going it would just be the marginal sectors being marked as good only to fail minutes later. The disk surface scans find the marginal errors and the final scan reports no problems.
 
-![image](https://github.com/frownbreaker/Disk-Defibrillator/assets/24481030/48d2aae5-b7bc-418b-8e50-522a302602bd)
