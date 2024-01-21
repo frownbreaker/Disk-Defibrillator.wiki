@@ -15,7 +15,7 @@ As you can see you will end up with 5 types of disk.
 1. Formatted with no errors - ideal for all uses
 1. Formatted with some errors but the errors are marked as bad on the disk so the operating system won't use them. Good for working program disks and working non-original data, where a loss would not pose a problem. Examples might be boot disks, program disks, or font disks. Note that some devices with disk drives (typewriters etc) use the disk and assume the whole disk is working without error. Most computers will tolerate disks with bad sectors marked as bad.
 1. Disks that will not format. [Reviving End of Life Disks](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Reviving-End-of-Life-Disks)
-1. Disk with readable data
+1. Disk with readable data, decide what you want to do with the data the script will not format disks with data. This is by design, feel free to remove this check.
 1. Disks that make [an odd sound](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Floppy-disk-drive-sounds) when inserted: Remove IMMEDIATELY don't wait for the script to end PRESS EJECT WHILE THE DISK IS IN USE and [use only for spare parts](https://github.com/frownbreaker/Disk-Defibrillator/wiki/Reviving-End-of-Life-Disks).
 
 
